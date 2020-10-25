@@ -8,10 +8,11 @@ Simple error checking is in place, recognizing spelling mistakes of commands or 
 
 ![](features/error_basic.png)
 
+<!--
 Some advanced checks are in place, preventing hard to find mistakes. For example, ensuring that the vehicle is defined that `attachtovehicle` refers to:
 
 ![](features/error_advanced.png)
-
+-->
 
 # Behaviours
 Behaviours of humans are displayed in a readable format.
